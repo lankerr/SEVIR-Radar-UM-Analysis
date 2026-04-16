@@ -1,0 +1,28 @@
+# Checkpoints & model weights
+runs_lite/
+runs_nopatch/
+*.pt
+*.ckpt
+
+# Data files
+*.npz
+*.h5
+*.npy
+*.mat
+
+# Images (generated)
+*.png
+
+# PDF papers
+*.pdf
+
+# JSON results (generated)
+*.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS
+Thumbs.db
+.DS_Store
